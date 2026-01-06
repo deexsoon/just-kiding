@@ -1,0 +1,140 @@
+html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            
+            /* --- PENGATURAN BACKGROUND GLOBAL DARI background.png --- */
+            background-image: url('background.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Efek parallax pada background */
+            background-color: #010D18; /* Warna fallback jika gambar gagal dimuat */
+            color: #E2E8F0; 
+            overflow-x: hidden;
+        }
+        
+        .text-accent {
+            color: #00CFFF; 
+        }
+        /* Mengubah warna kartu menjadi lebih transparan, agar background terlihat */
+        .bg-card {
+            background-color: rgba(8, 28, 46, 0.7); /* Lebih transparan dari sebelumnya */
+            backdrop-filter: blur(4px); /* Efek blur ringan */
+        }
+        /* Menghapus background section yang sebelumnya solid */
+        #about, #gallery, #contact {
+            background-color: transparent !important;
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        
+        /* --- STYLING NAVBAR --- */
+        header {
+            background-color: rgba(1, 13, 24, 0.9); /* Sedikit transparan agar background terlihat */
+            backdrop-filter: blur(8px); /* Blur lebih kuat untuk navbar */
+            transition: transform 0.3s ease-in-out; 
+        }
+        .navbar-hidden {
+            transform: translateY(-100%);
+        }
+
+        /* --- STYLING KHUSUS HOME SECTION (Diperlukan overlay untuk kontras) --- */
+        #home {
+            position: relative; 
+            background-image: none; /* Dihapus dari sini karena sudah di body */
+        }
+        /* Overlay khusus di bagian home agar teks di atasnya sangat jelas */
+        #home::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            /* Overlay yang lebih pekat di hero section */
+            background-color: rgba(1, 13, 24, 0.75); 
+            z-index: 1;
+        }
+        /* Memastikan konten (teks, foto) di atas overlay */
+        #home > div { 
+            position: relative;
+            z-index: 2;
+        }
+        /* --- AKHIR STYLING HOME SECTION --- */
+
+
+        /* Efek animasi sederhana saat scroll */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .headline-line::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: #00CFFF;
+            margin-top: 10px;
+        }
+
+        .placeholder-image {
+            background-color: rgba(4, 18, 33, 0.8);
+            border: 2px solid #00CFFF;
+            border-radius: 40% 60% 70% 30% / 50% 50% 50% 50%; 
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+        .project-img {
+            width: 100%;
+            height: 200px; 
+            object-fit: cover; 
+            border-radius: 0.75rem 0.75rem 0 0;
+            margin-bottom: 0; 
+        }
+
+        /* Styling Galeri */
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 10px rgba(0, 207, 255, 0.1);
+        }
+        .gallery-img {
+            width: 100%;
+            height: 300px; 
+            object-fit: cover;
+            transition: transform 0.5s ease; 
+        }
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 207, 255, 0.85); 
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            cursor: pointer;
+        }
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.1); 
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        .overlay-text {
+            color: #010D18; 
+            font-weight: bold;
+            padding: 1rem;
+        }

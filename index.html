@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdurrahman - Personal Portfolio</title>
+    
+    <!-- TAG FAVICON -->
+    <link rel="icon" type="image/png" href="favicon.png" onerror=this href="https://placehold.co/16x16/00CFFF/010D18?text=A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="selection:bg-accent selection:text-white">
+
+    <!-- Navbar -->
+    <header id="main-navbar" class="fixed top-0 left-0 right-0 z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="logo.png" alt="Logo Abdurrahman" class="h-8 w-8 rounded-full" 
+                     onerror=null href="https://placehold.co/32x32/00CFFF/010D18?text=A'; this.classList.remove('h-8', 'w-8'); this.classList.add('h-6','w-6', 'p-1', 'bg-accent', 'text-sm', 'font-bold')">
+                <span class="text-2xl font-bold text-accent">ABDURRAHMAN</span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-accent transition duration-300">HOME</a>
+                <a href="#about" class="hover:text-accent transition duration-300">ABOUT ME</a>
+                <a href="#experience" class="hover:text-accent transition duration-300">EXPERIENCE</a>
+                <a href="#projects" class="hover:text-accent transition duration-300">PROJECTS</a>
+                <a href="#gallery" class="hover:text-accent transition duration-300">GALLERY</a>
+                <a href="#contact" class="hover:text-accent transition duration-300">CONTACT</a>
+                
+            </nav>
+            <a href="gmail.com" class="hidden md:block border border-accent text-accent px-4 py-2 rounded-lg hover:bg-accent hover:text-[#010D18] transition duration-300">
+                LET'S TALK
+            </a>
+        </div>
+    </header>
+
+    <main class="pt-24">
+
+        <!-- 1. HERO SECTION (Menggunakan background body + overlay) -->
+        <section id="home" class="px-6 py-16 md:py-32 flex flex-col lg:flex-row items-center justify-between min-h-screen">
+            <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center justify-between w-full"> 
+                <div class="lg:w-1/2 mb-10 lg:mb-0 fade-in-up">
+                    
+                    <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4">
+                        HAY! I'M <span class="text-white">ABDURRAHMAN</span>
+                    </h1>
+                    <h2 class="text-3xl md:text-4xl font-bold text-accent mb-6">
+                        I'M A FOCUSED HIGH SCHOOL STUDENT
+                    </h2>
+                    <p class="text-lg text-gray-400 mb-8">
+                        Seorang siswa menengah atas yang sedang fokus mengembangkan **soft skill maupun hard skill**. Saya mencari peluang untuk bisa belajar dan mengembangkan kemampuan tersebut, sebagai pondasi untuk menuju dunia perkuliahan.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:space-x-8">
+                        <a href="#contact" class="hidden md:block border border-accent text-accent px-4 py-2 rounded-lg hover:bg-accent hover:text-[#010D18] transition duration-300">
+                            GET IN TOUCH
+                        </a>
+                        <div class="flex space-x-4 text-xl ml-1">
+                            <a href="https://instagram.com/abidrhmnn_" target="_blank" class="hover:text-accent transition duration-300" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="gmail.com" class="hover:text-accent transition duration-300" aria-label="Gmail">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-5/12 w-full flex justify-center fade-in-up" style="transition-delay: 0.2s;">
+                    <img src="classmet.png" alt="Foto Abdurrahman" class="placeholder-image shadow-2xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. TENTANG SAYA (ABOUT ME) -->
+        <section id="about" class="bg-card py-20">
+            <div class="max-w-6xl mx-auto px-6 flex flex-col lg:flex-row items-center justify-between">
+                <div class="lg:w-5/12 w-full mb-10 lg:mb-0 flex justify-center fade-in-up">
+                    <!-- Placeholder untuk foto, ganti dengan foto Anda -->
+                    <img src="abid.png" alt="Foto Abdurrahman profesional" class="w-full max-w-sm rounded-lg shadow-2xl border border-accent/20">
+                </div>
+
+                <div class="lg:w-1/2 fade-in-up" style="transition-delay: 0.2s;">
+                    <p class="text-sm font-medium uppercase text-accent mb-3">ABOUT ME</p>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 headline-line">
+                        I AM AVAILABLE FOR LEARNING OPPORTUNITIES
+                    </h2>
+                    <p class="text-lg text-gray-400 mb-8">
+                        Saya adalah individu yang **kritis dalam mengambil Keputusan**. Fokus saat ini adalah mengembangkan diri melalui pengalaman seperti mengikuti banyak lomba dan ikut serta menjadi EO dalam lingkup event sekolah. Saya siap mencari peluang belajar yang dapat mengembangkan soft skill maupun hard skill saya, menjadikannya fondasi kuat menuju dunia perkuliahan.
+                    </p>
+                    
+                    <div class="grid grid-cols-3 gap-4 mb-8">
+                        <div class="text-center p-3 bg-gray-800/50 rounded-lg">
+                            <span class="text-3xl font-bold text-accent block">Bogor</span>
+                            <p class="text-sm text-gray-400">Domisili</p>
+                        </div>
+                        <div class="text-center p-3 bg-gray-800/50 rounded-lg">
+                            <span class="text-3xl font-bold text-accent block">SMA Al Bunyan</span>
+                            <p class="text-sm text-gray-400">Institusi Pendidikan</p>
+                        </div>
+                        <div class="text-center p-3 bg-gray-800/50 rounded-lg">
+                            <span class="text-3xl font-bold text-accent block">2008</span>
+                            <p class="text-sm text-gray-400">Tahun Lahir</p>
+                        </div>
+                    </div>
+                    <a href="#experience" class="px-6 py-3 font-semibold rounded-lg border border-accent text-accent hover:bg-accent/10 transition duration-300">
+                        VIEW MY SKILLS
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. KETERAMPILAN & 4. PENGALAMAN (MY EXPERIENCE) -->
+        <section id="experience" class="max-w-6xl mx-auto px-6 py-20">
+            <p class="text-sm font-medium uppercase text-accent mb-3 text-center">MY EXPERIENCE</p>
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center headline-line mx-auto">
+                PENGALAMAN & PRESTASI TERKINI
+            </h2>
+
+            <!-- SKILLS -->
+            <div class="bg-card p-8 rounded-xl shadow-xl mb-12 fade-in-up">
+                <h3 class="text-2xl font-bold mb-4 text-accent">KETERAMPILAN UTAMA (SKILLS)</h3>
+                <div class="grid md:grid-cols-2 gap-6 text-lg">
+                    <div>
+                        <p class="font-semibold text-white">Hard Skills:</p>
+                        <ul class="list-disc list-inside ml-4 text-gray-400">
+                            <li>Canva</li>
+                            <li>Adobe Lightroom</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-white">Soft Skills:</p>
+                        <ul class="list-disc list-inside ml-4 text-gray-400">
+                            <li>Public Speaking</li>
+                            <li>Kepemimpinan</li>
+                            <li>Kesabaran</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECTS/EXPERIENCE GRID -->
+            <div class="grid grid-cols-5 md:grid-cols-3 gap-3 md:gap-6">
+                
+                <!-- Pengalaman 1: Bendahara -->
+                <div class="project-card bg-card p-6 rounded-xl shadow-xl border-t-4 border-accent fade-in-up">
+                     <img src="bendahara.png" >
+                    <div class="text-4xl text-accent mb-4 mt-7"><i class="fas fa-dollar"></i></div>
+                    <h4 class="text-xl font-bold mb-2 text-white">Bendahara Event Sekolah</h4>
+                    <p class="text-sm text-gray-400 mb-3">NLS SEKOLAH AL BUNYAN | Durasi: 3 Bulan</p>
+                    <p class="text-gray-400 text-sm">Melakukan pembuatan anggaran untuk proposal, mengatur keluar masuk dana. Pembelajaran kunci: memahami cara mengatur keuangan.</p>
+                </div>
+
+                <!-- Pengalaman 2: Prestasi Futsal -->
+                <div class="project-card bg-card p-6 rounded-xl shadow-xl border-t-4 border-accent fade-in-up" style="transition-delay: 0.2s;">
+                    <img src="tropy.png" >
+                    <div class="text-4xl text-accent mb-4 mt-7"><i class="fas fa-trophy"></i></div>
+                    <h4 class="text-xl font-bold mb-2 text-white">Meraih 3rd di Kejuaraan Futsal</h4>
+                    <p class="text-sm text-gray-400 mb-3">Nueclears, SMA Nurul Fikri Bogor.</p>
+                    <p class="text-gray-400 text-sm">Pencapaian dalam kompetisi olahraga tim, menunjukkan semangat kolaborasi dan kerja keras.</p>
+                </div>
+
+                <!-- Pengalaman 3: EO Event Sekolah -->
+                <div class="project-card bg-card p-6 rounded-xl shadow-xl border-t-4 border-accent fade-in-up" style="transition-delay: 0.4s;">
+                    <img src="event.png" >
+                    <div class="text-4xl text-accent mb-4 mt-7"><i class="fas fa-calendar-check"></i></div>
+                    <h4 class="text-xl font-bold mb-2 text-white">Keterlibatan EO Event Sekolah</h4>
+                    <p class="text-sm text-gray-400 mb-3">Pengalaman Organisasi</p>
+                    <p class="text-gray-400 text-sm">Aktif ikut serta menjadi Event Organizer (EO) dalam lingkup event sekolah, mengasah kemampuan kepemimpinan dan manajemen proyek.</p>
+                </div>
+            </div>
+        </section>
+ 
+        <!-- 6. GALERI KARYA (GALLERY SECTION) - BARU DITAMBAHKAN -->
+        <section id="gallery" class="bg-[#041221] py-20">
+            <div class="max-w-6xl mx-auto px-6">
+                <p class="text-sm font-medium uppercase text-accent mb-3 text-center">VISUAL COLLECTION</p>
+                <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center headline-line mx-auto">
+                    GALERI KARYA TERBAIK
+                </h2>
+
+                <!-- Grid Galeri 2x2 atau 3x2, diatur responsif -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                    
+                    <!-- Item Galeri 1 (Desain) -->
+                    <div class="fade-in-up">
+                        <img src="Dibasuno.png" 
+                             alt="Karya Desain Canva 1" 
+                             class="gallery-img cursor-pointer"
+                             onclick="alert('Ini adalah karya desain poster/infografis.')">
+                    </div>
+
+                    <!-- Item Galeri 2 (Fotografi) -->
+                    <div class="fade-in-up" style="transition-delay: 0.1s;">
+                        <img src="tea.png" 
+                             alt="Karya Fotografi Lightroom 2" 
+                             class="gallery-img cursor-pointer"
+                             onclick="alert('Ini adalah hasil editing foto lanskap.')">
+                    </div>
+
+                    <!-- Item Galeri 3 (Desain) -->
+                    <div class="fade-in-up" style="transition-delay: 0.2s;">
+                        <img src="1.png" 
+                             alt="Karya Desain Canva 3" 
+                             class="gallery-img cursor-pointer"
+                             onclick="alert('Ini adalah karya visual campaign.')">
+                    </div>
+                    
+                    <!-- Item Galeri 4 (Fotografi) -->
+                    <div class="fade-in-up" style="transition-delay: 0.3s;">
+                        <img src="cafe.png" 
+                             alt="Karya Fotografi Lightroom 4" 
+                             class="gallery-img cursor-pointer"
+                             onclick="alert('Ini adalah foto portrait yang diedit.')">
+                    </div>
+
+                </div>
+                
+                <div class="text-center mt-12 fade-in-up" style="transition-delay: 0.4s;">
+                    <!-- Tombol ini bisa dihubungkan ke halaman Galeri penuh atau Instagram -->
+                    <a href="https://instagram.com/abidrhmnn_" target="_blank" class="px-6 py-3 font-semibold rounded-lg bg-gray-800 text-[#FFFFFF] hover:bg-blue-500 bg-opacity-90 transition duration-300 shadow-xl">
+                        VIEW MORE ON INSTAGRAM
+                    </a>
+                </div>
+            </div>
+        </section>
+            
+        <!-- 7. SPOTIFY SECTION (Kembali ke mode fokus Spotify) -->
+        <section id="spotify" class="py-20">
+            <div class="max-w-4xl mx-auto px-6">
+                <p class="text-sm font-medium uppercase text-accent mb-3 text-center">CURRENT VIBES</p>
+                <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center headline-line mx-auto">
+                    MY SPOTIFY 
+                </h2>
+
+                <div class="space-y-8">
+                    <!-- Playlist/Album 1 -->
+                    <div class="fade-in-up bg-card p-4 rounded-xl shadow-xl">
+                        <h3 class="text-2xl font-bold text-accent mb-4"> My Favorite Song </h3>
+                        <!-- Iframe Spotify Playlist Placeholder -->
+                       <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/1RM4jcne1iJXnxX1vuGJC0?utm_source=generator"
+                        width="100%"
+                         height="352" 
+                         frameBorder="0" 
+                         allowfullscreen="" 
+                         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                         loading="lazy">
+                        </iframe>
+                    </div> 
+                </div>
+            </div>
+        </section>
+        </main>
+      <!-- Scripts -->
+    
+    <footer class="text-center py-8 text-sm text-gray-500 bg-[#000B1A]">
+        &copy; 2025 Abdurrahman.
+        <!-- 6. KONTAK (CONTACT) -->
+                <p class="text-sm font-medium uppercase text-accent mb-3">CONTACT ME</p>
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    MARI TERHUBUNG
+                </h2>
+                <p class="text-lg text-gray-400 mb-8 max-w-xl mx-auto">
+                    Jika Anda memiliki peluang belajar, proyek kolaborasi, atau sekadar ingin menyapa, silakan hubungi saya melalui saluran di bawah ini.
+                </p>
+
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-8 text-xl">
+                    <a href="mailto:abidk120708@gmail.com" class="hover:text-accent transition duration-300 flex items-center justify-center">
+                        <i class="fas fa-envelope mr-2"></i> abidk120708@gmail.com
+                    </a>
+                    <a href="https://instagram.com/abidrhmnn_" target="_blank" class="hover:text-accent transition duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram mr-2"></i> abidrhmnn_
+                    </a>
+                </div>
+    </footer>
+
+
+    <!-- tes  -->
+
+
+    <!-- JavaScript untuk efek scroll animasi (Fade In Up) -->
+    <script src="script.js"></script>
+</body>
+</html>
